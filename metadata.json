@@ -1,0 +1,8 @@
+{
+  "name": "SAAS 小程序电商管理后台",
+  "description": "基于现代办公美学设计的高性能企业级 SAAS 管理系统，集成商品管理、订单追踪、营销活动、制卡对账等全链路电商能力。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
